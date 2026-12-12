@@ -1,0 +1,7 @@
+interface:
+  display_name: "R350手表逆向"
+  short_description: "三星Gear Fit协议与固件逆向知识库"
+  default_prompt: "使用 $r350 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
